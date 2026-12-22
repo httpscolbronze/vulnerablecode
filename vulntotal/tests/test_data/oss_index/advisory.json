@@ -1,7 +1,7 @@
 [
   {
     "coordinates":"pkg:golang/github.com/cloudflare/cfrpki@v1.1.0",
-    "reference":"https://ossindex.sonatype.org/component/pkg:golang/github.com/cloudflare/cfrpki@v1.1.0?utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
+    "reference":"https://guide.sonatype.com/component/pkg:golang/github.com/cloudflare/cfrpki@v1.1.0?utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
     "vulnerabilities":[
       {
         "id":"CVE-2021-3907",
@@ -12,7 +12,7 @@
         "cvssVector":"CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
         "cwe":"CWE-22",
         "cve":"CVE-2021-3907",
-        "reference":"https://ossindex.sonatype.org/vulnerability/CVE-2021-3907?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
+        "reference":"https://guide.sonatype.com/vulnerability/CVE-2021-3907?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
         "externalReferences":[
           "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2021-3907",
           "https://github.com/cloudflare/cfrpki/security/advisories/GHSA-cqh2-vc2f-q4fh"
@@ -27,7 +27,7 @@
         "cvssVector":"CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
         "cwe":"CWE-787",
         "cve":"CVE-2021-3761",
-        "reference":"https://ossindex.sonatype.org/vulnerability/CVE-2021-3761?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
+        "reference":"https://guide.sonatype.com/vulnerability/CVE-2021-3761?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
         "externalReferences":[
           "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2021-3761",
           "https://github.com/cloudflare/cfrpki/pull/90",
@@ -44,7 +44,7 @@
         "cvssVector":"CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
         "cwe":"CWE-400",
         "cve":"CVE-2021-3908",
-        "reference":"https://ossindex.sonatype.org/vulnerability/CVE-2021-3908?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
+        "reference":"https://guide.sonatype.com/vulnerability/CVE-2021-3908?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
         "externalReferences":[
           "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2021-3908",
           "https://github.com/cloudflare/cfrpki/security/advisories/GHSA-g5gj-9ggf-9vmq"
@@ -59,7 +59,7 @@
         "cvssVector":"CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
         "cwe":"CWE-400",
         "cve":"CVE-2021-3909",
-        "reference":"https://ossindex.sonatype.org/vulnerability/CVE-2021-3909?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
+        "reference":"https://guide.sonatype.com/vulnerability/CVE-2021-3909?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
         "externalReferences":[
           "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2021-3909",
           "https://github.com/cloudflare/cfrpki/security/advisories/GHSA-8cvr-4rrf-f244"
@@ -74,7 +74,7 @@
         "cvssVector":"CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
         "cwe":"CWE-20",
         "cve":"CVE-2021-3910",
-        "reference":"https://ossindex.sonatype.org/vulnerability/CVE-2021-3910?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
+        "reference":"https://guide.sonatype.com/vulnerability/CVE-2021-3910?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
         "externalReferences":[
           "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2021-3910",
           "https://github.com/cloudflare/cfrpki/security/advisories/GHSA-5mxh-2qfv-4g7j"
@@ -89,7 +89,7 @@
         "cvssVector":"CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
         "cwe":"CWE-281",
         "cve":"CVE-2021-3978",
-        "reference":"https://ossindex.sonatype.org/vulnerability/CVE-2021-3978?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
+        "reference":"https://guide.sonatype.com/vulnerability/CVE-2021-3978?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
         "externalReferences":[
           "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2021-3978",
           "https://github.com/cloudflare/cfrpki/security/advisories/GHSA-3pqh-p72c-fj85"
@@ -104,7 +104,7 @@
         "cvssVector":"CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
         "cwe":"CWE-252",
         "cve":"CVE-2021-3911",
-        "reference":"https://ossindex.sonatype.org/vulnerability/CVE-2021-3911?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
+        "reference":"https://guide.sonatype.com/vulnerability/CVE-2021-3911?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
         "externalReferences":[
           "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2021-3911",
           "https://github.com/cloudflare/cfrpki/security/advisories/GHSA-w6ww-fmfx-2x22"
@@ -119,7 +119,7 @@
         "cvssVector":"CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
         "cwe":"CWE-400",
         "cve":"CVE-2021-3912",
-        "reference":"https://ossindex.sonatype.org/vulnerability/CVE-2021-3912?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
+        "reference":"https://guide.sonatype.com/vulnerability/CVE-2021-3912?component-type=golang&component-name=github.com%2Fcloudflare%2Fcfrpki&utm_source=python-requests&utm_medium=integration&utm_content=2.27.1",
         "externalReferences":[
           "http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2021-3912",
           "https://github.com/cloudflare/cfrpki/security/advisories/GHSA-g9wh-3vrx-r7hg"
@@ -129,11 +129,11 @@
         "id":"sonatype-2022-0972",
         "displayName":"sonatype-2022-0972",
         "title":"1 vulnerability found",
-        "description":"1 non-CVE vulnerability found. To see more details, please create a free account at https://ossindex.sonatype.org/ and request for this information using your registered account",
+        "description":"1 non-CVE vulnerability found. To see more details, please create a free account at https://guide.sonatype.com/ and request for this information using your registered account",
         "cvssScore":6.5,
         "cvssVector":"CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
         "cwe":"CWE-699",
-        "reference":"https://ossindex.sonatype.org/vulnerability/sonatype-2022-0972",
+        "reference":"https://guide.sonatype.com/vulnerability/sonatype-2022-0972",
         "externalReferences":[
           
         ]
